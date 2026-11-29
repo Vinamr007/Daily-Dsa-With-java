@@ -13,8 +13,17 @@ public class arraysortornot {
 //            }
 //        }
 
-
-
+int count=0;
+for(int i=0;i<arr.length-1;i++){
+    if(arr[i]>arr[i+1]){
+        count++;
+        System.out.println("array is not sorted");
+        return;
+    }
+}
+if(count==0){
+    System.out.println("array is sorted");
+}
 
 
     }
