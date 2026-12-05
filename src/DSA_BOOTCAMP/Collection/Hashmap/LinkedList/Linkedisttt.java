@@ -1,15 +1,7 @@
 package DSA_BOOTCAMP.Collection.Hashmap.LinkedList;
 
 import org.w3c.dom.Node;
-class ListNode {
-    int data;
-    ListNode next;
 
-    ListNode(int data) {
-        this.data = data;
-        this.next = null;
-    }
-}
 
 public class Linkedisttt{
     public static void main(String[] args) {

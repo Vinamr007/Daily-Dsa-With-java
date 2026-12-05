@@ -1,15 +1,7 @@
 
 package DSA_BOOTCAMP.Collection.Hashmap.LinkedList;
 
-class listNode {
-    int data;
-    ListNode next;
 
-    public listNode(int data) {
-        this.data = data;
-        this.next = null;
-    }
-}
 
 public class TraveseElement {
     public static void main(String[] args) {
