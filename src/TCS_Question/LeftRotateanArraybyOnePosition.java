@@ -2,37 +2,18 @@ package TCS_Question;
 
 public class LeftRotateanArraybyOnePosition {
 
-    public static void reverse(int[] arr,int st , int end ){
-         st=0;
-         end=arr.length-1;
-
-        while(st<end){
-            int temp=arr[st];
-             arr[st]=arr[end];
-            arr[end]=temp;
-            st++;
-            end--;
-
-        }
-
-
-    }
-
-  public static void reverse2(int[] arr,int st , int end){
-
-  }
-
-
-
-    public static void main(String[] args) {
+       public static void main(String[] args) {
 
         int[] arr = {1, 2, 3, 4, 5};
 
         // Write your logic here
 
+int first =arr[0];
 
-        reverse(arr);
-
+for(int i=0;i<arr.length-1;i++){
+    arr[i]=arr[i+1];
+}
+arr[arr.length-1]=first;
 
         // Print rotated array
         for (int i = 0; i < arr.length; i++) {
