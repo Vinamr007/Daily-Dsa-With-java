@@ -21,6 +21,7 @@ Session 7 — Interview Questions & Answers
    }
    }
 
+
 3. What is @Controller?
    Answer:
    @Controller is used to mark a class as a Spring MVC controller that handles web requests.
