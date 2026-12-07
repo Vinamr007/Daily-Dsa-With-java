@@ -1,4 +1,4 @@
-package Sorting;
+package DSA_BOOTCAMP.Sorting;
 
 public class insertionSort {
     public static void main(String[] args) {
