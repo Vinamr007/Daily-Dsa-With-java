@@ -1,4 +1,4 @@
-package TCS_Question;
+package TCS_Question.Day1;
 
 public class Trace_Of_Square_Matrix {
     public static void main(String[] args) {

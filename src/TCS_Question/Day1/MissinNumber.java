@@ -1,4 +1,4 @@
-package TCS_Question;
+package TCS_Question.Day1;
 
 public class MissinNumber {
     public static void main(String[] args) {

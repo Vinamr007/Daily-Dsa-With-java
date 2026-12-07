@@ -1,6 +1,4 @@
-package TCS_Question;
-
-import org.w3c.dom.ls.LSOutput;
+package TCS_Question.Day1;
 
 import java.util.Scanner;
 
